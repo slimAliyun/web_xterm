@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <path id="leaf" d="M16 16.2C15 13.4 11 11 9.4 7.2 8 3.6 11.2 1.1 16 5.8 20.8 1.1 24 3.6 22.6 7.2 21 11 17 13.4 16 16.2Z"/>
+    <linearGradient id="g-red" gradientUnits="userSpaceOnUse" x1="8" y1="16" x2="24" y2="16">
+      <stop offset="0" stop-color="#e23b62"/>
+      <stop offset="0.22" stop-color="#ef4444"/>
+      <stop offset="0.78" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#f2553a"/>
+    </linearGradient>
+    <linearGradient id="g-yellow" gradientUnits="userSpaceOnUse" x1="8" y1="16" x2="24" y2="16" gradientTransform="rotate(90 16 16)">
+      <stop offset="0" stop-color="#f0a020"/>
+      <stop offset="0.22" stop-color="#facc15"/>
+      <stop offset="0.78" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#d6d04a"/>
+    </linearGradient>
+    <linearGradient id="g-green" gradientUnits="userSpaceOnUse" x1="8" y1="16" x2="24" y2="16" gradientTransform="rotate(180 16 16)">
+      <stop offset="0" stop-color="#8bc34a"/>
+      <stop offset="0.22" stop-color="#22c55e"/>
+      <stop offset="0.78" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="g-blue" gradientUnits="userSpaceOnUse" x1="8" y1="16" x2="24" y2="16" gradientTransform="rotate(270 16 16)">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.22" stop-color="#3b82f6"/>
+      <stop offset="0.78" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22a7d8"/>
+    </linearGradient>
+  </defs>
+  <use href="#leaf" fill="url(#g-red)"/>
+  <use href="#leaf" fill="url(#g-yellow)" transform="rotate(90 16 16)"/>
+  <use href="#leaf" fill="url(#g-green)" transform="rotate(180 16 16)"/>
+  <use href="#leaf" fill="url(#g-blue)" transform="rotate(270 16 16)"/>
+  <circle cx="16" cy="16" r="2" fill="#fff7ed"/>
+</svg>

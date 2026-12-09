@@ -1,0 +1,16 @@
+{
+  "id": "wbx-a5-login",
+  "name": "A5 登录",
+  "service": "A500",
+  "write": "A502",
+  "indicate": "A501",
+  "notify": "A503",
+  "encoding": "hex",
+  "action": "a5-login",
+  "fields": [
+    { "name": "type", "label": "设备类型", "default": "gh_4bc17495d97a", "wide": true },
+    { "name": "id", "label": "设备 ID", "default": "e40415100020", "wide": true },
+    { "name": "timezone", "label": "时区", "default": "50" },
+    { "name": "phone", "label": "手机类型", "default": "00" }
+  ]
+}

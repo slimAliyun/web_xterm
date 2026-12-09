@@ -1,0 +1,114 @@
+{
+  "id": "wbx51-dfm",
+  "name": "Nordic UART · DFM",
+  "service": "6E400001-B5A3-F393-E0A9-E50E24DCCA9E",
+  "write": "6E400002-B5A3-F393-E0A9-E50E24DCCA9E",
+  "notify": "6E400003-B5A3-F393-E0A9-E50E24DCCA9E",
+  "maxTokens": 6,
+  "maxTokenLen": 19,
+  "groups": [
+    {
+      "label": "模式",
+      "items": [
+        { "id": "enter", "label": "进入DFM", "text": "dfm enter" },
+        { "id": "exit", "label": "退出", "text": "dfm exit" },
+        { "id": "ship", "label": "船运", "text": "dfm ship" }
+      ]
+    },
+    {
+      "label": "信息",
+      "items": [
+        { "id": "mac", "label": "MAC", "text": "dfm mac" },
+        { "id": "snr", "label": "读SN", "text": "dfm sn r" },
+        {
+          "id": "snw",
+          "label": "写SN",
+          "text": "dfm sn w {sn}",
+          "fields": [{ "name": "sn", "default": "", "wide": true, "len": 13 }]
+        }
+      ]
+    },
+    {
+      "label": "采样",
+      "items": [
+        {
+          "id": "touch",
+          "label": "触摸",
+          "text": "dfm touch {sec}",
+          "fields": [{ "name": "sec", "default": 60, "min": 1 }],
+          "timeout": "{sec}+3"
+        },
+        { "id": "air", "label": "对空", "text": "dfm touch air" },
+        { "id": "cali", "label": "接近", "text": "dfm touch cali" },
+        {
+          "id": "bms",
+          "label": "BMS",
+          "text": "dfm bms {sec}",
+          "fields": [{ "name": "sec", "default": 5, "min": 1 }],
+          "timeout": "{sec}+3"
+        },
+        {
+          "id": "ntc",
+          "label": "NTC",
+          "text": "dfm ntc {sec}",
+          "fields": [{ "name": "sec", "default": 5, "min": 1 }],
+          "timeout": "{sec}+3"
+        },
+        {
+          "id": "imu",
+          "label": "IMU",
+          "text": "dfm imu {sec}",
+          "fields": [{ "name": "sec", "default": 3, "min": 1 }],
+          "timeout": "{sec}+3"
+        },
+        {
+          "id": "temp",
+          "label": "体温",
+          "text": "dfm temp {sec}",
+          "fields": [{ "name": "sec", "default": 5, "min": 1 }],
+          "timeout": "{sec}+3"
+        },
+        {
+          "id": "motor",
+          "label": "马达",
+          "text": "dfm motor {sec}",
+          "fields": [{ "name": "sec", "default": 2, "min": 1, "max": 10 }],
+          "timeout": "{sec}+3"
+        }
+      ]
+    },
+    {
+      "label": "检测",
+      "items": [
+        { "id": "fs", "label": "文件系统", "text": "dfm fs" },
+        { "id": "ppghw", "label": "PPG硬件", "text": "dfm ppg hw" },
+        {
+          "id": "ppgg",
+          "label": "绿光",
+          "text": "dfm ppg ctr_g {sec}",
+          "fields": [{ "name": "sec", "default": 3, "min": 1, "max": 120 }],
+          "timeout": "{sec}+3"
+        }
+      ]
+    },
+    {
+      "label": "灯光",
+      "items": [
+        { "id": "ledon", "label": "开", "text": "dfm led on" },
+        { "id": "ledoff", "label": "关", "text": "dfm led off" },
+        { "id": "ledr", "label": "红", "text": "dfm led r" },
+        { "id": "ledg", "label": "绿", "text": "dfm led g" },
+        { "id": "ledb", "label": "蓝", "text": "dfm led b" }
+      ]
+    },
+    {
+      "label": "老化",
+      "items": [
+        { "id": "agestart", "label": "开始", "text": "dfm aging start" },
+        { "id": "agestop", "label": "停止", "text": "dfm aging stop" },
+        { "id": "agestat", "label": "状态", "text": "dfm aging status" },
+        { "id": "agelog", "label": "记录", "text": "dfm aging log" }
+      ]
+    }
+  ]
+}
